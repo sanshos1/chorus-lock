@@ -19,4 +19,4 @@ When the second movement is called, the contract records the indexes of aligned 
 
 The public reference may require semantic comparison rather than a simple hash check. Independent validators can fetch and interpret it, while the contract enforces authorship, threshold, index bounds, and the one-time transition from listening to a final score.
 
-`score-address.json` records the stage, conductor, opening transaction, and governing notation. The file is not a generic deployment manifest; it is the address page for this performance.
+The deploy command writes a local, ignored receipt under `artifacts/`. The public contract address belongs in this score and in the frontend environment, while generated machine receipts stay out of the repository.

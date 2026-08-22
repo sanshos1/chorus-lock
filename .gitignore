@@ -4,3 +4,4 @@ frontend/out/
 frontend/*.tsbuildinfo
 .env
 __pycache__/
+artifacts/
