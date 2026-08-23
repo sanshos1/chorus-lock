@@ -35,7 +35,7 @@ The web experience does not draw decorative singers from a static array. It read
 | Cue | Performer | Effect |
 |---|---|---|
 | `convene(...)` | organizer | establishes the score before anyone knows the ending |
-| `lock_refrain(id)` | any caller | begins validator listening and consensus |
+| `lock_refrain(id)` | conductor | begins validator listening and consensus |
 | `get_chorus(id)` | audience | returns the recorded performance |
 
 There is intentionally no `submit_yes_votes` cue.
@@ -57,6 +57,8 @@ Bradbury utilities: `scripts/`
 
 Before opening the house, run the Python cases, the GenVM contract linter, and the frontend production build. The stage reads `NEXT_PUBLIC_CONTRACT_ADDRESS` for the Bradbury deployment.
 
-**Current Bradbury score** — `0x883dED71094FF042aa5d5f3939Dd4d0F1D19A7A3`
+**Current Bradbury score** — `0xb237D49077316DD6A89244c77f77F55C2b8E18Ba`
+
+The full score was rehearsed live on Bradbury: [convene](https://explorer-bradbury.genlayer.com/transactions/0xa1b9323f2c3a6da5cf547c7720390ab73018dfb2404409a99ceed4968545fb24) → [lock refrain](https://explorer-bradbury.genlayer.com/transactions/0x38b06b8349d014eb4c2fa33909274a5856e252fd6284aa01c20b48a2ad81e613).
 
 **No single voice gets to impersonate a chorus.**

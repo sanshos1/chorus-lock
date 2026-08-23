@@ -1,7 +1,7 @@
 import { createAccount, createClient } from 'genlayer-js';
 import { testnetBradbury } from 'genlayer-js/chains';
 
-export const CONTRACT = (process.env.NEXT_PUBLIC_CONTRACT_ADDRESS || '0x0000000000000000000000000000000000000000') as `0x${string}`;
+export const CONTRACT = (process.env.NEXT_PUBLIC_CONTRACT_ADDRESS || '0xb237D49077316DD6A89244c77f77F55C2b8E18Ba') as `0x${string}`;
 export const EXPLORER = 'https://explorer-bradbury.genlayer.com/transactions';
 const endpoint = 'https://rpc-bradbury.genlayer.com';
 const reader:any = createClient({ chain:testnetBradbury, endpoint, account:createAccount() });
